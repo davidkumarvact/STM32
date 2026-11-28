@@ -1,0 +1,10 @@
+../LCD8/lcd8.c:16:6:lcdSetUp	1
+../LCD8/lcd8.c:31:6:lcdEnable	1
+../LCD8/lcd8.c:38:6:lcdWrite	3
+../LCD8/lcd8.c:54:6:lcdCommand	1
+../LCD8/lcd8.c:60:6:lcdInit	1
+../LCD8/lcd8.c:79:6:lcdChar	1
+../LCD8/lcd8.c:85:6:lcdString	2
+../LCD8/lcd8.c:91:6:lcdWriteInt	1
+../LCD8/lcd8.c:98:6:lcdWriteFloat	1
+../LCD8/lcd8.c:105:6:lcdSetCursor	3
