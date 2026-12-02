@@ -1,0 +1,7 @@
+../Core/Src/main.c:69:5:main	1
+../Core/Src/main.c:117:6:SystemClock_Config	3
+../Core/Src/main.c:159:13:MX_TIM3_Init	6
+../Core/Src/main.c:218:13:MX_TIM4_Init	6
+../Core/Src/main.c:276:13:MX_GPIO_Init	1
+../Core/Src/main.c:294:6:HAL_TIM_IC_CaptureCallback	5
+../Core/Src/main.c:331:6:Error_Handler	1
